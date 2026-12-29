@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miguel Amaral · Software Engineer &amp; AI Champion</title>
+  <meta name="description" content="Portfolio of Miguel Amaral — Software Engineer, AI Champion, and ISTQB CTFL v4.0 Certified Tester working across Python, C/C++, Golang, FastAPI, PostgreSQL, Docker, GitHub Actions, Jenkins, and AI tooling (Claude Code, GitHub Copilot, Google Antigravity, MCP, RAG, Agent Orchestration)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23d8f0ec'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='44' fill='%23236f6a'>MA</text></svg>" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Soothing ambient pastel background -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__orb ambient__orb--mint"></div>
+    <div class="ambient__orb ambient__orb--sky"></div>
+    <div class="ambient__orb ambient__orb--sage"></div>
+    <div class="ambient__grid"></div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo mono" aria-label="Miguel Amaral Home">
+        <span class="nav__bracket">&lt;</span>MA<span class="nav__bracket"> /&gt;</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__controls">
+        <button class="cmd-trigger mono" id="cmdTrigger" type="button" aria-label="Open command palette" title="Open command palette (Ctrl+K)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <span class="cmd-trigger__text">Palette</span>
+          <kbd id="cmdShortcut">Ctrl K</kbd>
+        </button>
+
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Switch light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <div class="status-pill reveal">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span class="mono">Software Engineer · AI Champion · ISTQB® CTFL 4.0</span>
+          </div>
+
+          <h1 class="hero__name reveal">
+            Hi, I'm <span class="gradient-text">Miguel Amaral</span>
+          </h1>
+
+          <p class="hero__role reveal">
+            Building reliable software, automated quality systems &amp; AI-augmented workflows.
+          </p>
+
+          <p class="hero__tagline reveal">
+            I'm a <strong>Software Engineer</strong> with 4 years of experience across
+            <strong>C/C++, Python, Golang, backend APIs, CI/CD automation, and AI enablement</strong>.
+            From building an <strong>automated software factory</strong> to maintaining
+            <strong>Hardware-in-the-Loop pipelines</strong> as an <strong>ISTQB certified</strong>
+            tester, I love turning modern tooling into clean, dependable software.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore my work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="Miguel_Amaral_Resume.pdf" download="Miguel_Amaral_Resume.pdf" class="btn btn--soft">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Resume</span>
+            </a>
+            <a href="26-CTFL%204-282383-12.pdf" download="Miguel_Amaral_ISTQB_CTFL_v4.pdf" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span>ISTQB Cert</span>
+            </a>
+          </div>
+
+          <div class="hero__quick-links reveal">
+            <a href="https://linkedin.com/in/miguel-silva-amaral" target="_blank" rel="noopener" class="quick-link mono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <span class="quick-link__sep" aria-hidden="true">·</span>
+            <a href="mailto:miguel.s.amaral1999@gmail.com" class="quick-link mono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              miguel.s.amaral1999@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive IDE / Terminal Playground -->
+        <div class="hero__playground reveal">
+          <div class="studio" id="studioWindow">
+            <div class="studio__bar">
+              <div class="studio__dots" aria-hidden="true">
+                <span class="dot dot--rose"></span>
+                <span class="dot dot--amber"></span>
+                <span class="dot dot--mint"></span>
+              </div>
+              <div class="studio__tabs" role="tablist" aria-label="Interactive code and terminal playground">
+                <button class="studio__tab active mono" role="tab" aria-selected="true" aria-controls="panel-code" id="tab-code" data-tab="code" type="button">
+                  engineer.py
+                </button>
+                <button class="studio__tab mono" role="tab" aria-selected="false" aria-controls="panel-mcp" id="tab-mcp" data-tab="mcp" type="button">
+                  mcp.json
+                </button>
+                <button class="studio__tab mono" role="tab" aria-selected="false" aria-controls="panel-term" id="tab-term" data-tab="term" type="button">
+                  <span class="studio__tab-dot" aria-hidden="true"></span>terminal
+                </button>
+              </div>
+            </div>
+
+            <!-- Panel 1: engineer.py -->
+            <div class="studio__panel active" id="panel-code" role="tabpanel" aria-labelledby="tab-code">
+              <pre class="mono code-block"><code><span class="c-cm"># Clean architecture, reproducible CI/CD, modern AI tooling.</span>
+<span class="c-kw">from</span> dataclasses <span class="c-kw">import</span> dataclass
+
+<span class="c-dec">@dataclass</span>(frozen=<span class="c-num">True</span>)
+<span class="c-kw">class</span> <span class="c-ty">SoftwareEngineer</span>:
+    name: <span class="c-ty">str</span> = <span class="c-str">"Miguel Amaral"</span>
+    role: <span class="c-ty">str</span> = <span class="c-str">"Software Engineer"</span>
+    languages: <span class="c-ty">tuple</span> = (<span class="c-str">"Python"</span>, <span class="c-str">"C++"</span>, <span class="c-str">"C"</span>, <span class="c-str">"Golang"</span>)
+    backend: <span class="c-ty">tuple</span> = (<span class="c-str">"FastAPI"</span>, <span class="c-str">"Pydantic"</span>, <span class="c-str">"PostgreSQL"</span>, <span class="c-str">"Redis"</span>)
+    ai_tooling: <span class="c-ty">tuple</span> = (
+        <span class="c-str">"Claude Code"</span>, <span class="c-str">"GitHub Copilot"</span>,
+        <span class="c-str">"Google Antigravity"</span>, <span class="c-str">"MCP"</span>, <span class="c-str">"RAG"</span>,
+    )
+    devops: <span class="c-ty">tuple</span> = (<span class="c-str">"GitHub Actions"</span>, <span class="c-str">"Jenkins"</span>, <span class="c-str">"Docker"</span>)
+    cert: <span class="c-ty">str</span> = <span class="c-str">"ISTQB® CTFL v4.0"</span>
+
+    <span class="c-kw">def</span> <span class="c-fn">craft</span>(self) -&gt; <span class="c-ty">str</span>:
+        <span class="c-kw">return</span> <span class="c-str">"Reliable software, powered by CI/CD &amp; AI"</span></code></pre>
+            </div>
+
+            <!-- Panel 2: mcp.json -->
+            <div class="studio__panel" id="panel-mcp" role="tabpanel" aria-labelledby="tab-mcp" hidden>
+              <pre class="mono code-block"><code>{
+  <span class="c-ty">"workflow"</span>: <span class="c-str">"automated-software-factory"</span>,
+  <span class="c-ty">"assistants"</span>: [<span class="c-str">"Claude Code"</span>, <span class="c-str">"GitHub Copilot"</span>, <span class="c-str">"Google Antigravity"</span>],
+  <span class="c-ty">"orchestration"</span>: [<span class="c-str">"MCP"</span>, <span class="c-str">"RAG"</span>, <span class="c-str">"Agent Orchestration"</span>],
+  <span class="c-ty">"pipelines"</span>: {
+    <span class="c-ty">"sdlc"</span>: [<span class="c-str">"docs"</span>, <span class="c-str">"codegen"</span>, <span class="c-str">"ci-diagnostics"</span>, <span class="c-str">"code-review"</span>],
+    <span class="c-ty">"ci_cd"</span>: [<span class="c-str">"GitHub Actions"</span>, <span class="c-str">"Jenkins"</span>, <span class="c-str">"Docker"</span>, <span class="c-str">"Robot Framework"</span>]
+  },
+  <span class="c-ty">"qualityGate"</span>: <span class="c-str">"ISTQB CTFL v4.0 + HIL"</span>
+}</code></pre>
+            </div>
+
+            <!-- Panel 3: Interactive Terminal -->
+            <div class="studio__panel studio__panel--term" id="panel-term" role="tabpanel" aria-labelledby="tab-term" hidden>
+              <div class="term__chips" aria-label="Quick terminal commands">
+                <button type="button" class="term__chip mono" data-cmd="whoami">whoami</button>
+                <button type="button" class="term__chip mono" data-cmd="stack">stack</button>
+                <button type="button" class="term__chip mono" data-cmd="ai">ai</button>
+                <button type="button" class="term__chip mono" data-cmd="istqb">istqb</button>
+                <button type="button" class="term__chip mono" data-cmd="projects">projects</button>
+                <button type="button" class="term__chip mono" data-cmd="neofetch">neofetch</button>
+              </div>
+              <div class="term__output mono" id="termOutput" aria-live="polite">
+                <div class="term__line term__line--muted">Welcome to miguel.sh — type a command or tap a chip above.</div>
+                <div class="term__line"><span class="term__prompt">miguel@dev:~$</span> whoami</div>
+                <div class="term__line term__line--accent">Miguel Amaral · Software Engineer · AI Engineer Champion · ISTQB® CTFL 4.0</div>
+              </div>
+              <form class="term__form mono" id="termForm" autocomplete="off">
+                <label for="termInput" class="term__prompt">miguel@dev:~$</label>
+                <input id="termInput" class="term__input mono" type="text" placeholder="try 'help', 'ai', 'istqb', 'theme'..." spellcheck="false" />
+              </form>
+            </div>
+
+            <div class="studio__footer mono">
+              <span><span class="studio__status-dot" aria-hidden="true"></span>main</span>
+              <span>ISTQB® CTFL 4.0</span>
+              <button type="button" class="studio__try-term mono" id="tryTerminalBtn">try terminal →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll mono" aria-label="Scroll to About section">
+        <span>scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow mono">01 // about</span>
+          <h2 class="section__title">Deep curiosity</h2>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm a <strong>Software Engineer</strong> with <strong>4 years of experience</strong>
+              in <strong>heat pump firmware</strong>, <strong>CI/CD automation</strong>, and
+              <strong>AI enablement</strong> at <strong>Bosch Home Comfort</strong> in Aveiro,
+              Portugal — working largely in <strong>C/C++ and Python</strong>, alongside
+              <strong>Golang</strong> and modern backend tooling like <strong>FastAPI, Flask,
+              Pydantic, PostgreSQL, and Redis</strong>.
+            </p>
+            <p>
+              As our team's <strong>AI Engineer Champion</strong>, I lead hands-on sessions to
+              modernize our SDLC using <strong>Claude Code</strong>, <strong>GitHub Copilot</strong>,
+              and <strong>Google Antigravity</strong> — and built an
+              <strong>automated software factory</strong> combining <strong>MCP</strong>,
+              <strong>RAG</strong>, and <strong>Agent Orchestration</strong> to streamline
+              documentation, code generation, CI/CD failure diagnostics, and standards-aligned code reviews.
+            </p>
+            <p>
+              As the primary maintainer of our <strong>Hardware-in-the-Loop (HIL)</strong> pipelines
+              and an <strong>ISTQB® Certified Tester (CTFL v4.0)</strong>, I care deeply about code
+              quality, reproducibility, and weaving state-of-the-art technologies into day-to-day 
+              engineering workflows.
+            </p>
+          </div>
+
+          <div class="about__facts">
+            <div class="fact reveal">
+              <span class="fact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span class="fact__value mono">4+ yrs</span>
+              <span class="fact__label">Production Software Engineering</span>
+            </div>
+
+            <div class="fact reveal">
+              <span class="fact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"/><circle cx="12" cy="12" r="2"/></svg>
+              </span>
+              <span class="fact__value mono">AI</span>
+              <span class="fact__label">Team AI Engineer Champion</span>
+            </div>
+
+            <div class="fact reveal">
+              <span class="fact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span class="fact__value mono">CTFL 4.0</span>
+              <span class="fact__label">ISTQB® Certified Tester</span>
+            </div>
+
+            <div class="fact reveal">
+              <span class="fact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </span>
+              <span class="fact__value mono">MSc</span>
+              <span class="fact__label">Electrical Engineering · AI Focus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--tinted" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow mono">02 // experience</span>
+          <h2 class="section__title">Where I've contributed</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__card reveal">
+            <div class="timeline__rail" aria-hidden="true">
+              <span class="timeline__dot"></span>
+            </div>
+            <div class="timeline__body">
+              <header class="timeline__header">
+                <div>
+                  <h3>Software Engineer <span class="accent">· AI Champion</span></h3>
+                  <p class="timeline__company">Bosch Home Comfort <span class="muted">· Aveiro, Portugal</span></p>
+                </div>
+                <span class="timeline__date mono">Sep 2022 — Present</span>
+              </header>
+
+              <p class="timeline__summary">
+                Full-lifecycle software engineering across distributed telemetry ingestion, secure
+                OTA delivery, Jenkins &amp; GitHub Actions CI/CD, HIL verification, and AI-powered
+                developer experience.
+              </p>
+
+              <ul class="timeline__points">
+                <li>
+                  <strong>AI &amp; Developer Experience:</strong> Championed AI-assisted engineering
+                  workflows across the team, leading hands-on sessions to modernize our SDLC with
+                  <strong>Claude Code</strong>, <strong>GitHub Copilot</strong>, and
+                  <strong>Google Antigravity</strong> — and built an <strong>automated software
+                  factory</strong> streamlining documentation, code generation, CI/CD failure
+                  diagnostics, and code reviews aligned with internal coding standards.
+                </li>
+                <li>
+                  <strong>Distributed Data Ingestion Tool:</strong> Architected a modular,
+                  hardware-agnostic pub/sub platform (<strong>MQTT</strong>) to ingest and normalize
+                  multi-protocol telemetry streams (CAN, LIN, Modbus) into a single source of truth,
+                  enabling cross-functional teams to easily plug in custom clients.
+                </li>
+                <li>
+                  <strong>Over-The-Air Update Pipeline:</strong> Contributed to a secure, end-to-end
+                  delivery pipeline for binary updates, implementing authentication, decryption,
+                  integrity checks, and payload optimization that reduced deployment times by up to
+                  <strong>50%</strong>.
+                </li>
+                <li>
+                  <strong>CI/CD &amp; DevOps:</strong> Designed and maintained <strong>Jenkins</strong>
+                  and <strong>GitHub Actions</strong> CI/CD pipelines, orchestrating nightly
+                  <strong>Robot Framework</strong> HIL integration test suites to keep builds fast,
+                  stable, and reliable.
+                </li>
+                <li>
+                  <strong>Workflow Automation &amp; Enablement:</strong> Automated documentation,
+                  packaging, and test workflows with custom scripts, acting as the team's go-to
+                  point of contact for resolving external infrastructure and automation blockers.
+                </li>
+              </ul>
+
+              <div class="tags">
+                <span class="tag tag--ai mono">Automated Software Factory</span>
+                <span class="tag tag--ai mono">Claude Code · Copilot · Google Antigravity</span>
+                <span class="tag mono">Python</span>
+                <span class="tag mono">C/C++</span>
+                <span class="tag mono">Golang</span>
+                <span class="tag mono">GitHub Actions</span>
+                <span class="tag mono">Jenkins</span>
+                <span class="tag mono">Docker</span>
+                <span class="tag mono">MQTT</span>
+                <span class="tag mono">Robot Framework</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS & INITIATIVES ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow mono">03 // projects &amp; initiatives</span>
+          <h2 class="section__title">Systems &amp; workflows I've built</h2>
+        </div>
+
+        <!-- Featured AI Champion Spotlight Card -->
+        <article class="spotlight reveal">
+          <div class="spotlight__top">
+            <span class="spotlight__badge mono">
+              <span class="spotlight__badge-dot" aria-hidden="true"></span>
+              Featured Initiative · AI &amp; Developer Experience
+            </span>
+            <span class="mono muted spotlight__meta">Software Factory · Enablement · Agent Orchestration</span>
+          </div>
+
+          <div class="spotlight__grid">
+            <div class="spotlight__copy">
+              <h3 class="spotlight__title">Automated Software Factory &amp; AI Enablement</h3>
+              <p>
+                Championed AI-assisted engineering workflows across the team — leading hands-on
+                enablement sessions to modernize the SDLC using <strong>Claude Code</strong>,
+                <strong>GitHub Copilot</strong>, and <strong>Google Antigravity</strong>.
+              </p>
+              <p>
+                Built an <strong>automated software factory</strong> combining <strong>RAG</strong>,
+                <strong>MCP (Model Context Protocol)</strong>, and <strong>Agent Orchestration</strong>
+                to streamline documentation, code generation, <strong>CI/CD failure diagnostics</strong>,
+                and code reviews aligned with internal guidelines and coding standards.
+              </p>
+              <div class="tags">
+                <span class="tag tag--ai mono">Claude Code</span>
+                <span class="tag tag--ai mono">GitHub Copilot</span>
+                <span class="tag tag--ai mono">Google Antigravity</span>
+                <span class="tag tag--ai mono">MCP</span>
+                <span class="tag tag--ai mono">RAG</span>
+                <span class="tag tag--ai mono">Agent Orchestration</span>
+                <span class="tag tag--ai mono">SDLC Automation</span>
+              </div>
+            </div>
+
+            <!-- Geeky calming pipeline visualization -->
+            <div class="flow-diagram" aria-label="Automated Software Factory Flow">
+              <div class="flow-diagram__header mono">// software_factory.pipeline</div>
+              <div class="flow-node">
+                <span class="flow-node__num mono">01</span>
+                <div>
+                  <strong>RAG &amp; Internal Standards</strong>
+                  <span>Guidelines, codebase &amp; spec grounding</span>
+                </div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-node">
+                <span class="flow-node__num mono">02</span>
+                <div>
+                  <strong>MCP &amp; Agent Orchestration</strong>
+                  <span>Docs, codegen, reviews &amp; CI diagnostics</span>
+                </div>
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-node flow-node--highlight">
+                <span class="flow-node__num mono">03</span>
+                <div>
+                  <strong>CI/CD &amp; ISTQB Quality Gates</strong>
+                  <span>GitHub Actions, Jenkins &amp; HIL suites</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Core Engineering Project Cards -->
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__head">
+              <div class="card__icon card__icon--sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="19" cy="18" r="2"/></svg>
+              </div>
+              <span class="card__kind mono">Distributed Systems</span>
+            </div>
+            <h3 class="card__title">Distributed Data Ingestion Tool</h3>
+            <p class="card__desc">
+              Architected a modular, hardware-agnostic <strong>pub/sub platform (MQTT)</strong> to
+              ingest and normalize multi-protocol telemetry streams (<strong>CAN, LIN, Modbus</strong>)
+              into a single source of truth, enabling cross-functional teams to easily plug in custom
+              clients.
+            </p>
+            <div class="tags">
+              <span class="tag mono">Python</span>
+              <span class="tag mono">MQTT</span>
+              <span class="tag mono">Pub/Sub</span>
+              <span class="tag mono">Telemetry</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__head">
+              <div class="card__icon card__icon--mint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m8 11 4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+              </div>
+              <span class="card__kind mono">Delivery &amp; Security</span>
+            </div>
+            <h3 class="card__title">Over-The-Air Update Pipeline</h3>
+            <p class="card__desc">
+              Contributed to a secure, end-to-end delivery pipeline for binary updates —
+              implementing <strong>authentication, decryption, integrity checks</strong>, and
+              payload optimization that reduced deployment times by up to <strong>50%</strong>.
+            </p>
+            <div class="tags">
+              <span class="tag mono">C/C++</span>
+              <span class="tag mono">OTA Delivery</span>
+              <span class="tag mono">Security</span>
+              <span class="tag mono">Integrity Checks</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__head">
+              <div class="card__icon card__icon--sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <span class="card__kind mono">CI/CD &amp; DevOps</span>
+            </div>
+            <h3 class="card__title">CI/CD &amp; HIL Automation</h3>
+            <p class="card__desc">
+              Designed and maintained <strong>Jenkins</strong> and <strong>GitHub Actions</strong>
+              pipelines orchestrating nightly <strong>Robot Framework</strong> integration test
+              suites, plus custom scripts automating documentation, packaging, and cross-team
+              infrastructure blockers.
+            </p>
+            <div class="tags">
+              <span class="tag mono">GitHub Actions</span>
+              <span class="tag mono">Jenkins</span>
+              <span class="tag mono">Robot Framework</span>
+              <span class="tag mono">Docker</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--tinted" id="skills">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="section__eyebrow mono">04 // stack &amp; toolkit</span>
+            <h2 class="section__title">Skills &amp; technologies</h2>
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter skills by domain">
+            <button type="button" class="filter-pill active mono" data-filter="all">All</button>
+            <button type="button" class="filter-pill mono" data-filter="ai">AI &amp; Agents</button>
+            <button type="button" class="filter-pill mono" data-filter="swe">Software</button>
+            <button type="button" class="filter-pill mono" data-filter="qa">Quality &amp; Ops</button>
+          </div>
+        </div>
+
+        <div class="skills" id="skillsGrid">
+          <div class="skill skill--featured reveal" data-cat="ai">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// AI Tooling &amp; Agentic Stack</h3>
+              <span class="skill__badge mono">Champion</span>
+            </div>
+            <div class="tags">
+              <span class="tag tag--ai mono">Claude Code</span>
+              <span class="tag tag--ai mono">GitHub Copilot</span>
+              <span class="tag tag--ai mono">Google Antigravity</span>
+              <span class="tag tag--ai mono">MCP (Model Context Protocol)</span>
+              <span class="tag tag--ai mono">RAG</span>
+              <span class="tag tag--ai mono">Agent Orchestration</span>
+              <span class="tag tag--ai mono">Automated Software Factory</span>
+              <span class="tag tag--ai mono">Context Engineering</span>
+              <span class="tag tag--ai mono">Prompt Engineering</span>
+              <span class="tag tag--ai mono">PyTorch &amp; Deep Learning</span>
+            </div>
+          </div>
+
+          <div class="skill reveal" data-cat="swe">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// Programming Languages</h3>
+            </div>
+            <div class="tags">
+              <span class="tag mono">Python</span>
+              <span class="tag mono">C++</span>
+              <span class="tag mono">C</span>
+              <span class="tag mono">Golang</span>
+              <span class="tag mono">Bash</span>
+            </div>
+          </div>
+
+          <div class="skill reveal" data-cat="swe">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// Backend, APIs &amp; Data</h3>
+            </div>
+            <div class="tags">
+              <span class="tag mono">FastAPI</span>
+              <span class="tag mono">Flask</span>
+              <span class="tag mono">Pydantic</span>
+              <span class="tag mono">PostgreSQL</span>
+              <span class="tag mono">Redis</span>
+            </div>
+          </div>
+
+          <div class="skill reveal" data-cat="qa">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// CI/CD, Containers &amp; OS</h3>
+            </div>
+            <div class="tags">
+              <span class="tag mono">GitHub Actions</span>
+              <span class="tag mono">Jenkins</span>
+              <span class="tag mono">Docker</span>
+              <span class="tag mono">WSL</span>
+              <span class="tag mono">Workflow Automation</span>
+            </div>
+          </div>
+
+          <div class="skill reveal" data-cat="qa">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// Software Quality &amp; Testing</h3>
+            </div>
+            <div class="tags">
+              <span class="tag tag--mint mono">ISTQB® CTFL v4.0</span>
+              <span class="tag mono">Robot Framework</span>
+              <span class="tag mono">HIL Integration Testing</span>
+              <span class="tag mono">Static Testing</span>
+              <span class="tag mono">Test Design &amp; Management</span>
+              <span class="tag mono">CI Failure Diagnostics</span>
+            </div>
+          </div>
+
+          <div class="skill reveal" data-cat="swe">
+            <div class="skill__head">
+              <h3 class="skill__title mono">// Distributed &amp; Delivery Systems</h3>
+            </div>
+            <div class="tags">
+              <span class="tag mono">MQTT</span>
+              <span class="tag mono">Pub/Sub Architecture</span>
+              <span class="tag mono">Secure OTA Pipelines</span>
+              <span class="tag mono">CAN · LIN · Modbus</span>
+              <span class="tag mono">OOP &amp; Algorithms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CREDENTIALS ============ -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow mono">05 // education &amp; credentials</span>
+          <h2 class="section__title">Academic roots &amp; certification</h2>
+        </div>
+
+        <div class="creds-grid">
+          <!-- MSc Education Card -->
+          <article class="cred-card reveal">
+            <div class="cred-card__top">
+              <div class="cred-card__icon cred-card__icon--sky" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <span class="cred-pill cred-pill--sky mono">Master's Degree</span>
+            </div>
+
+            <h3 class="cred-card__title">MSc. Electrical &amp; Computer Engineering</h3>
+            <p class="cred-card__org">Instituto Superior Técnico</p>
+            <p class="cred-card__meta mono">Sep 2017 — Dec 2022 · Lisbon, Portugal</p>
+
+            <p class="cred-card__detail">
+              <strong>Specialization:</strong> Control, Robotics &amp; Artificial Intelligence.
+            </p>
+            <p class="cred-card__detail">
+              <strong>Master's Thesis:</strong> Evaluation of neural network architectures for
+              performance in reinforcement learning environments (robotic locomotion) using
+              <strong>Python &amp; PyTorch</strong>.
+            </p>
+            <p class="cred-card__detail">
+              <strong>Coursework:</strong> Machine Learning, Deep Learning, Algorithms &amp; Data
+              Structures, Object-Oriented Programming.
+            </p>
+
+            <div class="cred-langs">
+              <span class="mono muted">// languages:</span>
+              <span class="lang-chip">Portuguese <em class="mono muted">native</em></span>
+              <span class="lang-chip">English <em class="mono muted">proficient</em></span>
+            </div>
+          </article>
+
+          <!-- ISTQB Certification Card -->
+          <article class="cred-card cred-card--cert reveal">
+            <div class="cred-card__top">
+              <div class="cred-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <span class="cred-pill mono">Verified Certification</span>
+            </div>
+
+            <h3 class="cred-card__title">ISTQB® Certified Tester — Foundation Level (CTFL v4.0)</h3>
+            <p class="cred-card__org">German Testing Board (GTB) · iSQI GmbH</p>
+            <p class="cred-card__meta mono">Issued Sep 2026 · ID: 26-CTFL 4-282383-12</p>
+
+            <p class="cred-card__detail">
+              Covers the full v4.0 syllabus: fundamentals of testing, testing throughout the SDLC,
+              static testing, test analysis &amp; design, test activity management, and modern test tools.
+            </p>
+
+            <div class="cred-card__actions">
+              <a href="26-CTFL%204-282383-12.pdf" target="_blank" rel="noopener" class="btn btn--soft btn--sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>View Certificate</span>
+              </a>
+              <a href="26-CTFL%204-282383-12.pdf" download="Miguel_Amaral_ISTQB_CTFL_v4.pdf" class="btn btn--ghost btn--sm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download PDF</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--tinted" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="section__eyebrow mono">06 // get in touch</span>
+          <h2 class="contact-card__title">Let's build something thoughtful</h2>
+          <p class="contact-card__blurb">
+            Interested in collaborating on software engineering, AI-assisted developer tooling,
+            or quality-first systems? My inbox is always open.
+          </p>
+
+          <div class="contact-card__actions">
+            <a href="mailto:miguel.s.amaral1999@gmail.com" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email Miguel</span>
+            </a>
+
+            <button type="button" class="btn btn--soft" id="copyEmailBtn" data-email="miguel.s.amaral1999@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a href="https://linkedin.com/in/miguel-silva-amaral" target="_blank" rel="noopener" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="contact-card__docs">
+            <a href="Miguel_Amaral_Resume.pdf" download="Miguel_Amaral_Resume.pdf" class="doc-link mono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Download Resume (PDF)
+            </a>
+            <a href="26-CTFL%204-282383-12.pdf" download="Miguel_Amaral_ISTQB_CTFL_v4.pdf" class="doc-link mono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              Download ISTQB Certificate (PDF)
+            </a>
+            <a href="tel:+351926954323" class="doc-link mono">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +351 926 954 323
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="mono">Crafted by Miguel Amaral · <span class="accent">return 0;</span></p>
+      <p class="mono muted">Press <kbd class="footer__kbd">Ctrl+K</kbd> for command palette</p>
+    </div>
+  </footer>
+
+  <!-- ============ COMMAND PALETTE (Easter Egg) ============ -->
+  <div class="palette-backdrop" id="paletteBackdrop" hidden aria-hidden="true">
+    <div class="palette" role="dialog" aria-modal="true" aria-labelledby="paletteLabel">
+      <div class="palette__head">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <label id="paletteLabel" class="sr-only" for="paletteInput">Command palette search</label>
+        <input type="text" id="paletteInput" class="palette__input mono" placeholder="Type a command or jump to section..." autocomplete="off" spellcheck="false" />
+        <kbd class="palette__esc mono">ESC</kbd>
+      </div>
+      <ul class="palette__list" id="paletteList" role="listbox"></ul>
+      <div class="palette__foot mono">
+        <span>↑↓ navigate</span>
+        <span>↵ select</span>
+        <span>esc close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

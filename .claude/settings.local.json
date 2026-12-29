@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "WebFetch(domain:franciscoreisizquierdo.github.io)",
+      "Bash(pip install *)"
+    ]
+  }
+}
